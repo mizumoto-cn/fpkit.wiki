@@ -5,12 +5,12 @@ Welcome to the fpkit wiki!
 ## Menu
 
 - Functional Kit
-  - [Numerics, Reflection, and Atomic Operations](./Wiki/Functional/fp1.md)
-  - [Functional Programming Operations (Composition / Currying / Filter / Map / Fold)](./Wiki/Functional/fp2.md)
-  - [Optional / Maybe](./Wiki/Functional/fp3.md)
+  - [Numerics, Reflection, and Atomic Operations](https://github.com/mizumoto-cn/fpkit/wiki/fp1)
+  - [Functional Programming Operations (Composition / Currying / Filter / Map / Fold)](https://github.com/mizumoto-cn/fpkit/wiki/fp2)
+  - [Optional / Maybe](https://github.com/mizumoto-cn/fpkit/wiki/fp3)
 - Generic Kit
-  - [Slice](./Wiki/Slice/slice.md)
-  - [Queue](./Wiki/Queue/queue.md)
+  - [Slice](https://github.com/mizumoto-cn/fpkit/wiki/slice)
+  - [Queue](https://github.com/mizumoto-cn/fpkit/wiki/queue)
 
 ## Contributing
 
